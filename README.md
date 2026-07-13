@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://github.com/RohanNalawade" alt="rohannalawade" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohannalawade" alt="rohannalawade" /></a> </p>
-
 - 🔭 I’m currently working on **Airline**
 
 - 💬 Ask me about **React.js, Next.js**
